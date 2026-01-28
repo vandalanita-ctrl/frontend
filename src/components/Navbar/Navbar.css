@@ -1,0 +1,44 @@
+.main{
+ background-color: orange;
+ display: flex;
+ height: 170px;
+ justify-content: center;
+ border-radius: 10px;
+ font-size: larger;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+ .logo{
+    justify-content: flex-start;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: row;
+}
+
+ 
+ 
+
+
+ol{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin-top: 80px;
+}
+.container{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.b1{
+    margin-bottom: 20px;
+    padding: 5px;
+    border-radius: 7px;
+}
+.b1:hover{
+ background-color: blue;
+ color: white;
+ cursor: pointer;
+ box-shadow: black;
+}

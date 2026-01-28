@@ -1,0 +1,40 @@
+.footer{
+    height: 350px;
+   background-color:gray;
+    margin-top: 50px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.heading{
+    margin: 50px;
+}
+.img-footlogo{
+    height: 250px;
+    width: 200px;
+    margin-left: 30px;
+    margin-top: 50px;
+    border-radius: 50%;
+}
+.cat{
+    display: flex;
+    gap: 100px;
+}
+.code{
+    height: 250px;
+    width: 250px;
+    justify-content: end;
+    margin-left: 20px;
+    margin-top: 20px;
+   gap:50px;
+}
+.p-line{
+       margin-left: 20px;
+       align-items: center;
+}
+.bad{
+    height: 250px;
+    width: 250px;
+    margin-top: 20px;
+   gap: 250px;
+}
